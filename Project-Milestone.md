@@ -50,4 +50,5 @@ Hardware: M5 Core2 (ESP32-based with touchscreen & vibration motor).
 Software: Zephyr RTOS subscribes to /ais/event, updates display (textual status & ETA) and triggers vibration on “docking” events.
 
 MQTT Broker: Central hub (on local server or Raspberry Pi) running Mosquitto; relays messages between all nodes over Wi-Fi.
-![Project Block Diagram](https://github.com/user-attachments/assets/55a7a6a0-2ee8-4f82-9d97-319d1ce44ca0)
+<img width="531" alt="flowchart" src="https://github.com/user-attachments/assets/b3a4d7b9-b1db-44b9-8662-9e74a018f7a1" />
+
