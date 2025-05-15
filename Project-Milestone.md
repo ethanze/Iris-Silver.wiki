@@ -51,6 +51,15 @@ Software: Zephyr RTOS subscribes to /ais/event, updates display (textual status 
 
 MQTT Broker: Central hub (on local server or Raspberry Pi) running Mosquitto; relays messages between all nodes over Wi-Fi.
 
-## 4. Flowchart
+## 5. Flowchart
 <img width="531" alt="flowchart" src="https://github.com/user-attachments/assets/b3a4d7b9-b1db-44b9-8662-9e74a018f7a1" />
+
+## 6. KPI
+|      | Deliverable                   | KPI (acceptance threshold)                       |
+| ---- | ----------------------------- | ------------------------------------------------ |
+| D1   | Node‑1 (AIS Rx & decode)      | ≥ 90 % valid AIS frames / 5 s                    |
+| D2   | ETA algorithm module          | ETA error ≤ ±1min (vs. actual docking)           |
+| D3   | Audio alert (buzzer ≥70 dB)   | Alert latency ≤ 1 s from threshold               |
+| D4   | Visual + haptic UI (M5 Core2) | Screen update period ≤ 1 s; vibration on docking |
+| D5   | 24 h stability test           | System runs 2 h with **0** crash / reboot        |
 
