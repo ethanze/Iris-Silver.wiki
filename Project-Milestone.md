@@ -63,3 +63,7 @@ MQTT Broker: Central hub (on local server or Raspberry Pi) running Mosquitto; re
 | D4   | Visual + haptic UI (M5 Core2) | Screen update period ≤ 1 s; vibration on docking |
 | D5   | 24 h stability test           | System runs 2 h with **0** crash / reboot        |
 
+## 7.  Wireless Network Communications
+![WirelessNetworkCommunications](https://github.com/user-attachments/assets/b71ec83b-8669-42cd-b004-8a0f3a80eece)
+
+
